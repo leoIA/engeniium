@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <rect width="200" height="200" rx="20" fill="#1e40af"/>
+  <path d="M100 20L40 100H80L60 180L160 90H120L100 20Z" fill="#ffffff"/>
+  <text x="100" y="190" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="24" font-weight="bold">CRT-BA</text>
+</svg>

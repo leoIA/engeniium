@@ -1,0 +1,85 @@
+▲ Next.js 16.1.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://21.0.13.210:3000
+- Environments: .env
+
+✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+✓ Ready in 901ms
+○ Compiling / ...
+Image with src "/hero-banner.png" is using quality "90" which is not configured in images.qualities [75]. Please update your config to [75, 90].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+ GET / 200 in 4.0s (compile: 3.6s, render: 446ms)
+ GET / 200 in 4.1s (compile: 3.7s, render: 382ms)
+ GET / 200 in 144ms (compile: 3ms, render: 141ms)
+ GET / 200 in 134ms (compile: 4ms, render: 130ms)
+ GET / 200 in 136ms (compile: 4ms, render: 132ms)
+ GET / 200 in 131ms (compile: 2ms, render: 129ms)
+ GET / 200 in 86ms (compile: 2ms, render: 84ms)
+ GET / 200 in 86ms (compile: 1933µs, render: 84ms)
+ GET / 200 in 89ms (compile: 3ms, render: 87ms)
+ GET / 200 in 108ms (compile: 3ms, render: 105ms)
+ GET / 200 in 87ms (compile: 2ms, render: 85ms)
+✓ Compiled in 264ms
+ GET / 200 in 74ms (compile: 49ms, render: 25ms)
+✓ Compiled in 202ms
+✓ Compiled in 195ms
+Image with src "/hero-banner.png" is using quality "90" which is not configured in images.qualities [75]. Please update your config to [75, 90].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+ GET / 200 in 308ms (compile: 46ms, render: 262ms)
+✓ Compiled in 191ms
+✓ Compiled in 202ms
+Image with src "/hero-banner.png" is using quality "90" which is not configured in images.qualities [75]. Please update your config to [75, 90].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+ GET / 200 in 368ms (compile: 52ms, render: 316ms)
+ GET / 200 in 141ms (compile: 3ms, render: 138ms)
+ GET / 200 in 135ms (compile: 3ms, render: 133ms)
+✓ Compiled in 194ms
+Image with src "/hero-banner.png" is using quality "90" which is not configured in images.qualities [75]. Please update your config to [75, 90].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+ GET / 200 in 326ms (compile: 53ms, render: 273ms)
+✓ Compiled in 204ms
+✓ Compiled in 173ms
+✓ Compiled in 136ms
+Image with src "/hero-banner.png" is using quality "90" which is not configured in images.qualities [75]. Please update your config to [75, 90].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+ GET / 200 in 352ms (compile: 60ms, render: 293ms)
+ GET / 200 in 131ms (compile: 3ms, render: 128ms)
+ GET / 200 in 118ms (compile: 2ms, render: 116ms)
+ GET / 200 in 86ms (compile: 2ms, render: 84ms)
+ GET / 200 in 108ms (compile: 5ms, render: 103ms)
+✓ Compiled in 225ms
+✓ Compiled in 253ms
+✓ Compiled in 142ms
+Image with src "/hero-banner.png" is using quality "90" which is not configured in images.qualities [75]. Please update your config to [75, 90].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+ GET / 200 in 341ms (compile: 50ms, render: 291ms)
+ GET / 200 in 89ms (compile: 1728µs, render: 87ms)
+ GET / 200 in 150ms (compile: 5ms, render: 145ms)
+ GET / 200 in 123ms (compile: 1959µs, render: 121ms)
+ GET / 200 in 105ms (compile: 5ms, render: 100ms)
+ GET / 200 in 89ms (compile: 1952µs, render: 87ms)
+✓ Compiled in 244ms
+✓ Compiled in 144ms
+✓ Compiled in 129ms
+✓ Compiled in 132ms
+✓ Compiled in 128ms
+✓ Compiled in 140ms
+✓ Compiled in 7.2s
+✓ Compiled in 69ms
+✓ Compiled in 107ms
+✓ Compiled in 110ms
+✓ Compiled in 147ms
+✓ Compiled in 129ms
+✓ Compiled in 119ms
+✓ Compiled in 183ms
+✓ Compiled in 123ms
+✓ Compiled in 124ms
+Image with src "/hero-banner.png" is using quality "90" which is not configured in images.qualities [75]. Please update your config to [75, 90].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+ GET / 200 in 330ms (compile: 50ms, render: 280ms)
+ GET / 200 in 151ms (compile: 4ms, render: 147ms)

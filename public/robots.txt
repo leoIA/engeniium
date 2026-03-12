@@ -1,0 +1,7 @@
+# Sitemap para Leandro Souza - Técnico em Eletrotécnica
+# Salvador - BA
+
+User-agent: *
+Allow: /
+
+Sitemap: https://leandrosouza.com.br/sitemap.xml
